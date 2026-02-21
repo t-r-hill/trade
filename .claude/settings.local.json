@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:hyperliquid.gitbook.io)",
+      "WebFetch(domain:docs.reya.xyz)",
+      "WebFetch(domain:docs.rs)",
+      "Bash(wc:*)"
+    ]
+  }
+}
